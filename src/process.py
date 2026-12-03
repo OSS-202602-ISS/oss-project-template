@@ -52,7 +52,7 @@ def filter_records(records: list[dict], min_score: int) -> list[dict]:
 
 
 def summarize(records: list[dict]) -> dict:
-    """TODO (blank 2 of 2) - describe the filtered records in one small dict.
+Describe the filtered records in one     """TODO (blank 2 of 2) - describe the filtered records in one small dict.
 
     Args:
         records: the list returned by `filter_records`
